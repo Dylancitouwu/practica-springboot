@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Práctica Spring Boot - Inicio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+    <div class="container py-5">
+        <div class="card shadow-sm border-0 p-4 mx-auto" style="max-width: 720px;">
+            <h1 class="h3 fw-bold text-primary mb-2">Práctica 5: Framework Spring Boot</h1>
+            <p class="text-muted mb-4"> Demostración de controladores MVC con Thymeleaf y servicios API RESTful en formato JSON. </p>
+            <h2 class="h6 text-uppercase text-secondary fw-bold">Vistas MVC (Thymeleaf)</h2>
+            <div class="list-group mb-4">
+                <a href="/saludo" class="list-group-item list-group-item-action d-flex justify-content-between align-items-center">
+                    <span><strong>/saludo</strong> — SaludoController</span>
+                    <span class="badge bg-primary">GET</span>
+                </a>
+                <a href="/informacion" class="list-group-item list-group-item-action d-flex justify-content-between align-items-center">
+                    <span><strong>/informacion</strong> — InformacionController (Model)</span>
+                    <span class="badge bg-primary">GET</span>
+                </a>
+                <a href="/gestionUsuarios" class="list-group-item list-group-item-action d-flex justify-content-between align-items-center">
+                    <span><strong>/gestionUsuarios</strong> — UsuarioController (MVC + Modelo Usuario)</span>
+                    <span class="badge bg-primary">GET</span>
+                </a>
+            </div>
+            <h2 class="h6 text-uppercase text-secondary fw-bold">Endpoints REST (@RestController)</h2>
+            <div class="list-group">
+                <a href="/api/saludo" class="list-group-item list-group-item-action d-flex justify-content-between align-items-center">
+                    <span><strong>/api/saludo</strong> — SaludoRestController (JSON)</span>
+                    <span class="badge bg-success">REST</span>
+                </a>
+                <a href="/api/v1/usuarios" class="list-group-item list-group-item-action d-flex justify-content-between align-items-center">
+                    <span><strong>/api/v1/usuarios</strong> — UsuarioRestController (JSON)</span>
+                    <span class="badge bg-success">REST</span>
+                </a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
